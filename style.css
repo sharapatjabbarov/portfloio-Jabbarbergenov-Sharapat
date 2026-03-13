@@ -1,0 +1,334 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial;
+    color: white;
+    background: linear-gradient(#667eea);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+
+.header {
+    background-color: rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 30px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color:rgba(255,255,255,0.8);
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 80vh;
+}
+
+.hero-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.hero-content {
+    display: contents;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.name {
+    color: inherit;
+}
+
+.subtitle {
+    color:rgba(255,255,255,0.8);
+    margin-bottom: 15px;
+}
+
+.bio {
+    color:rgba(255,255,255,0.8);
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: white;
+    color: purple;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translatey(-3px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+.skills {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 24px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translatey(-5px);
+}
+
+.skill-icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.skill-card p {
+    color: rgba(255,255,255,0.8);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.about {
+    background: rgba(0,0,0,0.2);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.about-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-content p {
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 24px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-item {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translatey(-3px);
+}
+
+.contact-icon {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    color: white;
+    font-size: 14px;
+    margin: 0;
+    word-break: break-word;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+    background: rgba(255,255,255,0.25);
+    padding: 20px;
+    text-align: center;
+}
+
+
+.footer p {
+    color: rgba(255,255,255,0.8);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+
+
+
+
+
+@media (min-width: 768px) {
+    .skills-grid {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .hero-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
